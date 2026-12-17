@@ -1,14 +1,14 @@
-# Tarea Semana 3 - Comparacion entre Programacion Tradicional y Programacion Orientada a Objetos
+# Tarea Semana 3 - Programacion Tradicional vs POO
 
-**Estudiante:** Hamilton Romero Novoa
+Estudiante: Hamilton Romero Novoa
 
-## Descripcion de los programas
+En esta tarea hice dos programas en Python que resuelven lo mismo pero de dos maneras distintas. Los dos registran y muestran los datos de una mascota (nombre, especie y edad) y la idea era comparar como cambia el codigo entre la programacion tradicional y la orientada a objetos.
 
-En esta tarea se desarrollaron dos programas en Python que resuelven el mismo problema: registrar y mostrar la informacion basica de una mascota (nombre, especie y edad).
+## Lo que hice en cada programa
 
-- **Programacion tradicional:** se encuentra en la carpeta `programacion_tradicional`. El archivo `tradicional.py` resuelve el problema usando solo variables y funciones. Los datos se piden por teclado y se muestran de forma organizada. No se usan clases ni objetos.
+En la carpeta `programacion_tradicional` esta el archivo `tradicional.py`. Ahi resolvi todo con funciones y variables nomas, sin usar clases. Los datos se piden por teclado y despues se muestran ordenados.
 
-- **Programacion orientada a objetos:** se encuentra en la carpeta `programacion_poo`. El programa esta separado en dos archivos. El archivo `mascota.py` tiene la clase `Mascota` con sus atributos y los metodos `mostrar_informacion()` y `hacer_sonido()`. El archivo `main.py` crea dos objetos de la clase y ejecuta sus metodos.
+En la carpeta `programacion_poo` separe el programa en dos archivos. En `mascota.py` cree la clase Mascota con sus atributos y los metodos para mostrar la informacion y para hacer el sonido. En `main.py` creo dos mascotas y uso esos metodos para mostrar sus datos.
 
 ## Estructura del proyecto
 
@@ -21,8 +21,8 @@ programacion_poo/
 README.md
 ```
 
-## Reflexion sobre las diferencias
+## Lo que note (reflexion)
 
-En la programacion tradicional la informacion y las acciones estan sueltas en variables y funciones, entonces si quiero manejar varias mascotas el codigo se vuelve mas repetido y mas dificil de ordenar.
+Haciendo las dos versiones me di cuenta de que en la forma tradicional todo queda mas suelto, las funciones por un lado y los datos por otro, entonces si quisiera manejar varias mascotas se me haria mas enredado.
 
-En la programacion orientada a objetos la clase `Mascota` junta los datos y los metodos en un solo lugar, asi que crear una mascota nueva es solo crear un objeto. Esto hace que el programa sea mas ordenado, mas facil de reutilizar y mas facil de ampliar si quiero agregar mas mascotas o mas acciones.
+Con la POO se siente mas ordenado porque la clase junta los datos y lo que la mascota puede hacer en un solo lugar. Para agregar otra mascota solo creo otro objeto y ya. A mi parecer la POO termina siendo mas comoda cuando el programa empieza a crecer.
