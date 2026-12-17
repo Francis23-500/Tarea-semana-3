@@ -2,11 +2,11 @@
 
 Estudiante: Hamilton Romero Novoa
 
-En esta tarea hice dos programas en Python que resuelven lo mismo pero de dos maneras distintas. Los dos registran y muestran los datos de una mascota (nombre, especie y edad) y la idea era comparar como cambia el codigo entre la programacion tradicional y la orientada a objetos.
+En esta tarea hice dos programas en Python que resuelven lo mismo pero de dos maneras distintas los dos registran y muestran los datos de una mascota (nombre, especie y edad) y la idea era comparar como cambia el codigo entre la programacion tradicional y la orientada a objetos.
 
 ## Lo que hice en cada programa
 
-En la carpeta `programacion_tradicional` esta el archivo `tradicional.py`. Ahi resolvi todo con funciones y variables nomas, sin usar clases. Los datos se piden por teclado y despues se muestran ordenados.
+En la carpeta `programacion_tradicional` esta el archivo `tradicional.py  ahi resolvi todo con funciones y variables nomas, sin usar clases los datos se piden por teclado y despues se muestran ordenados.
 
 En la carpeta `programacion_poo` separe el programa en dos archivos. En `mascota.py` cree la clase Mascota con sus atributos y los metodos para mostrar la informacion y para hacer el sonido. En `main.py` creo dos mascotas y uso esos metodos para mostrar sus datos.
 
@@ -21,7 +21,7 @@ programacion_poo/
 README.md
 ```
 
-## Lo que note (reflexion)
+## extra
 
 Haciendo las dos versiones me di cuenta de que en la forma tradicional todo queda mas suelto, las funciones por un lado y los datos por otro, entonces si quisiera manejar varias mascotas se me haria mas enredado.
 
